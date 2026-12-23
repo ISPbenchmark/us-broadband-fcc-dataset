@@ -1,3 +1,5 @@
+![ISPBenchmark US Broadband & BEAD Open Dataset](./ispbenchmark-github-banner.png)
+
 # US Broadband Pricing, Fiber Coverage & NTIA BEAD Dataset (2026–2027)
 
 Open, CC BY 4.0 dataset of audited US residential internet plans (FCC Broadband Consumer Labels, 47 CFR § 8.1), 24-month post-promotional true costs, and 51-state + DC FTTH fiber coverage and NTIA BEAD federal grant allocations.
